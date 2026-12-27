@@ -32,6 +32,18 @@ In many countries, home broadband connections still suffer from **strict ISP dat
 
 ---
 
+## Screenshots
+
+![Steam Store Download Card](screenshots/1.png)
+
+| Step 1 — Add `.manifest` Files | Step 2 — Depot Keys & Options |
+| :---: | :---: |
+| ![Add manifest files modal](screenshots/2.png) | ![Depot keys and options modal](screenshots/3.png) |
+
+![Active Downloads Drawer](screenshots/4.png)
+
+---
+
 ## Building from Source
 
 ### Common Prerequisites
