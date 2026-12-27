@@ -1,0 +1,26 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Allows Steam Store remote pages to invoke Semaver IPC commands and listen to download events.",
+  "windows": ["main"],
+  "remote": {
+    "urls": [
+      "https://store.steampowered.com/*",
+      "https://*.steampowered.com/*"
+    ]
+  },
+  "permissions": [
+    "core:default",
+    "allow-get-platform-info",
+    "allow-pick-download-dir",
+    "allow-pick-manifest-files",
+    "allow-parse-manifest",
+    "allow-validate-depot-key",
+    "allow-start-download",
+    "allow-cancel-download",
+    "allow-retry-download",
+    "allow-dismiss-download",
+    "allow-get-downloads-snapshot",
+    "allow-open-download-dir"
+  ]
+}
